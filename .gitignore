@@ -1,0 +1,10 @@
+node_modules
+.next
+.pglite-data
+.env
+.env.local
+coverage
+dist
+*.tsbuildinfo
+public/uploads
+.tmp-renders
